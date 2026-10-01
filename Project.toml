@@ -1,16 +1,27 @@
 name = "ThinPlateSplines"
 uuid = "1d861738-f48e-4029-b1d3-81ce6bc7f5ab"
 authors = ["Al Nejati"]
-version = "0.2.0"
+version = "0.2.1"
 
 [deps]
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 Tullio = "bc48ee85-29a4-5162-ae0b-a64e1601d4bc"
 
+[weakdeps]
+GeometryBasics = "5c1252a2-5f33-56bf-86c9-59e7332b4326"
+
+[extensions]
+ThinPlateSplinesGeometryBasicsExt = "GeometryBasics"
+
 [compat]
 julia = "1.9"
 Tullio = "0.3"
+GeometryBasics = "0.4, 0.5"
 
 [extras]
+GeometryBasics = "5c1252a2-5f33-56bf-86c9-59e7332b4326"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["GeometryBasics", "Test"]
